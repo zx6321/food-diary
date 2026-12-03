@@ -44,3 +44,9 @@ html{scroll-behavior:smooth;overscroll-behavior-y:none}body{-webkit-font-smoothi
 @media(hover:hover){.reviewCard:hover{box-shadow:0 9px 26px #5a402212}.reviewDishLink:hover{background:#fff9f3}.recentToggle:hover{color:#a53b3b}}
 @media(max-width:700px){.sectionHeading{grid-template-columns:1fr auto;align-items:center}.recentSearch{grid-column:1/-1;grid-row:2}.recordTotal{grid-column:2;grid-row:1}.placeSummary{flex-wrap:wrap;gap:5px 9px}}
 @media(max-width:520px){.reviewCardHead .placeSummary h3{font-size:20px}.reviewCard{padding:14px}.reviewDishes{gap:4px}.recentSearch{min-height:46px}.visitSummary{padding:13px}.sectionHeading{gap:10px}.records.isCollapsed{padding-bottom:10px}}
+
+/* V17 */
+.record{color:#302d2a;align-items:flex-start;content-visibility:visible;contain:layout paint;transition:none}.record b{white-space:normal;overflow-wrap:anywhere;line-height:1.45}.record img,.record .thumb{flex:0 0 68px}.record .main{padding:3px 0}.resultDishes{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.resultDishes>span{background:#fff2e2;color:#805326;padding:4px 8px;border-radius:8px;font-size:12px}.recentContent{display:block;transition:none}.recentSearch input,.reviewSearch input,.field input,.field textarea{font-size:16px;transition:none}.reviewCard,.shell{animation:none}.reviewSearch{border:1px solid #ded1c5}.recentSearch{min-height:48px}.moreResults{width:100%;color:#84511e}.editorFields .field textarea{min-height:120px}html{scroll-behavior:auto}.record:active{transform:none}.day{content-visibility:visible}.recordTotal{white-space:nowrap}
+
+/* V18 display name */
+.top>div{min-width:0;flex:1;padding-right:12px}.top h1{overflow-wrap:anywhere;line-height:1.2}.top .iconBtn{flex-shrink:0}.top{align-items:center}#renameForm .field{margin:14px 0}#renameForm input{border:1px solid var(--line);font-size:16px}#renameForm button:disabled{opacity:.55}
